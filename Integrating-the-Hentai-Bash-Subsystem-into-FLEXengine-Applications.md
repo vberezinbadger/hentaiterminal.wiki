@@ -1,3 +1,8 @@
-## Integrating the Hentai Bash Subsystem into FLEXengine Applications
+### What it is?
+Most often, in case of errors, various crashes and other problems, or when testing functions in applications based on FLEXengine, a special tool is required with which you can view the state of the application, see how much RAM it consumes, or test various functions that are not available in the application interface , but is in the root of the application, and these functions can only be enabled through the console tool. We present to you Hentai Bash - Hentai Terminal, but stripped down and capable of working only with the application container.
 
-### dfg
+### More about Hentai Bash
+Hentai Bash is the same as the regular Hentai Bash Subsystem in Hentai Terminal, but it is stripped down in functionality: it has no Windows integrations and cannot run Windows applications. Hentai Bash can work with a specific application through which you opened the Hentai Bash Console, and only through the application that supports Hentai Bash. Through the Hentai Bash console, you can test functions that you cannot enable in the usual way (they are not visible, but they can only be enabled and used through Hentai Bash). You can test your application, enable debug output, and more.
+
+### When will it appear?
+After the release of Hentai Terminal and the release of the functional engine FLEXengine, Hentai Bash will also appear. It will be built into applications by default. You can start the console by pressing F12 (may change in the release). We will report this and more in our [community](https://vk.com/kolibracorp.hterminal)!
