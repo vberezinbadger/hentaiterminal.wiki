@@ -1,0 +1,1 @@
+Hentai Terminal is currently under development. We can follow the development or help with the development in the official [Hentai Terminal community](https://vk.com/kolibracorp.hterminal) at VK.
