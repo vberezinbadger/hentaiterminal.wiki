@@ -1,5 +1,4 @@
-## Hentai Terminal Documentation
-### Welcome to Hentai Terminal Documentation.
+#### Welcome to Hentai Terminal Documentation.
 
 #### What is this?
 The Hentai Terminal documentation will allow you to quickly understand aspects of the software, understand the program description, create your own commands, and so on.
